@@ -9,6 +9,9 @@ L'atelier, initialement prévu pour 25 personnes (tailles de la salle) a réunit
 * Sur [le blog Xebia](http://blog.xebia.fr/2013/04/29/retour-sur-le-scrumday-2013/)
 * Sur [le blog So@t](http://blog.soat.fr/2013/06/scrum-day-2013-journal-de-bord/)
 
+### Le support de présentation
+[Support de présentation utilisé tout au long de l'atelier](../tree/master/occurrences/scrumday2013/ATELIER-SCRUMDAY2013.pdf)
+
 ### Le fruit du travail des participants
 
 Les éléments ci-dessous sont le fruit du travail des participants : les jugements et propositions sont subjectifs et ne sont ni exhaustifs ni applicables en l'état à tout contexte. 
