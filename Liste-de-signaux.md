@@ -5,6 +5,7 @@ Vous trouverez également le [support de travail regroupant la totalité des sig
 * Le Scrum Master affecte les User Stories aux membres de l’équipe lors du Sprint Planning.
 * Le Product Owner présente (pour la première fois) une série d’écrans / fonctionnalités à réaliser sur le Sprint qui va démarrer. Il laisse l’équipe avec le Scrum Master et leur demande d’estimer. Le lendemain toutes les User Stories sont dans le backlog de Sprint et l’équipe démarre l’itération.
 * Le Scrum Master demande à chaque début de Sprint à l’équipe de mettre la User Story la plus simple à la valeur 1 et la plus complexe à la valeur 20, puis de répartir de manière homogène le reste sur la suite de Fibonacci.
+* Lors du démarrage d'un projet, Le product owner demande à l'équipe de développement d'estimer la charge, de s'engager sur une date et de s'y tenir quitte à multiplier les heures supplémentaires pour le finaliser.
 
 ## Déroulement du Sprint
 * Les itérations / Sprints n’ont pas toujours la même durée.
@@ -26,6 +27,7 @@ Vous trouverez également le [support de travail regroupant la totalité des sig
 ## Indicateurs
 * La colonne “In progress” du tableau Kanban de l’équipe contient deux fois plus de tâches que le nombre de membres de l’équipe.
 * Plusieurs jours que le build sur la plateforme d’intégration continue est au rouge et personne ne s’en préoccupe. Chaque développeur rencontre individuellement des difficultés à faire fonctionner le logiciel sur son poste.
+* Le product owner est présent à mi temps et impose à l'équipe de développement une série d'outils de tracking des indicateurs projets ainsi que l'utilisation de logiciels de communication à distance.
 
 ## Organisation
 * L’équipe de test ne partage pas les bureaux avec l’équipe de développement, et intervient essentiellement en fin d’itération.
@@ -33,6 +35,8 @@ Vous trouverez également le [support de travail regroupant la totalité des sig
 * Après plusieurs Sprints, le Scrum Master explique à l’équipe qu’il a constaté qu’ 1 point de vélocité équivalait à 0.5 jours homme, et challenge désormais les estimations de points d’effort en effectuant la conversion.
 * Un Business Analyst à 100% sur le projet a l’habitude de prendre la parole au Daily Scrum, mais son activité n'est pas couverte par le tableau Kanban.
 * Les User Stories sont estimées, le Sprint est démarré, il est demandé à chaque développeur démarrant une nouvelle User Story de rédiger avant tout des Critères d’Acceptation et de les faire valider par un testeur avant d’entamer le développement.
+* Le Product Owner souhaite avoir accès aux sources du projet en cours de développement.
+* Le DSI intervient en cours de projet pour savoir si la date du 10/10/2013 sera tenue pour la fin du projet en cours de développement.
 
 ## Revue de Sprint
 * Une User Story considérée finie par le développeur est présentée en revue de Sprint (démo) et le Product Owner constate qu’elle est partiellement réalisée.
@@ -44,3 +48,16 @@ Vous trouverez également le [support de travail regroupant la totalité des sig
 * Après la revue de sprint, l’équipe décide d’annuler la rétrospective car le prochain Sprint doit être préparée ainsi que quelques actions post-démo menée.
 * L’équipe ressort d’une rétrospective riche en échanges mais sans conclusion, et part prendre un verre pour fêter la fin de sprint. Le lendemain, le nouveau Sprint est lancé.
 * Pour gagner du temps, le Scrum Master suggère à chaque membre de l’équipe de lui envoyer par mail sa contribution à la rétrospective... Il agrégera le tout et rédigera un compte-rendu.
+
+## Livraison
+* Le client du projet ne veut pas commencer à utiliser l'application en production tant qu'elle n'est pas livrée dans sa version définitive.
+* L'équipe a fait valider ses user stories auprès du Product Owner mais des régressions sont identifiées lors de la mise en production. Le Product Owner rejette la responsabilité sur l'équipe.
+
+## Management
+* La hiérarchie (ex: le DSI) demande par mail une estimation en j.h du reste à faire sur le projet en cours à l'équipe de développement.
+* Le Manager du service valide systématiquement les choix techniques (techno,conception) faits par l'équipe de développement.
+
+## Revue de code
+* Un développeur prend la main en début de revue de code et décide de refactorer une partie du code. Ce refactoring dure toute la durée allouée à la revue et les autres développeurs ont perdu le fil.
+* Un développeur s'élève contre les autres pour imposer sa façon de voir les choses sur la manière de réécrire la méthode ciblée.
+* La revue de code est systématiquement faite par le même développeur faisant office de référent technique.
