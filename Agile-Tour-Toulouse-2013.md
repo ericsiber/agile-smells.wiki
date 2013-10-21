@@ -247,3 +247,128 @@ _Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
 * S'expliquer (l'expression ouvert des impacts) afin de stopper la pratique
 * Refaire une formation
 * Montrer le retour sur investissement
+
+***
+
+> Lors du démarrage d'un projet, le Product Owner demande à l'équipe de développement d'estimer la charge, de s'engager sur une date et de s'y tenir quitte à multiplier les heures supplémentaires pour le finaliser.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Pas de possibilité et prendre en compte le changement => produit qui ne correspond pas au besoin
+* Stress, démotivation
+* On n'oeuvre pas pour le projet mais pour le contrat
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Les individus et leurs interactions, plus que les processus et les outils
+* La collaboration avec les clients, plus que la négociation contractuelle
+* L'adaptation au changement, plus que le suivi d'un plan
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Le changement est accepté, même tardivement dans le développement, car les processus agiles exploitent le changement comme avantage compétitif pour le client.
+* Le projet doit impliquer des personnes motivées. Donnez leur l'environnement et le soutien dont elles ont besoin et faites leur confiance quant au respect des objectifs.
+* Les processus agiles promeuvent un rythme de développement soutenable (afin d'éviter la non qualité découlant de la fatigue).
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Important
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Formation du Product Owner
+* Faire intervenir le Scrum Master
+* Affiner les critères d'acceptance
+
+***
+
+> Les itérations / sprints n'ont pas toujours la même durée
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Mesure de la vélocité impossible (facturation ?)
+* Perte du rythme du projet
+* Risque de bouger l'itération en fonction du travail au lieu d'adapter le travail à l'itération
+* Manque de visibilité pour le Product Owner
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+Non renseigné
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* La plus haute priorité est de satisfaire le client en livrant rapidement et régulièrement des fonctionnalités à forte valeur ajoutée.
+* La livraison s'applique à une application fonctionnelle, toutes les deux semaines à deux mois, avec une préférence pour la période la plus courte.
+* Les processus agiles promeuvent un rythme de développement soutenable (afin d'éviter la non qualité découlant de la fatigue).
+* A intervalle régulier, l'équipe réfléchit aux moyens de devenir plus efficace, puis accorde et ajuste son processus de travail en conséquence.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Moyen
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Définir une durée minimale et maximale, pour éviter les dérives
+* Identifier les raisons ayant conduit à ce comportement
+
+***
+
+> Lors de la revue de sprint, le développeur qui procède à la démo détaille au maximum les actions réalisées en s'appuyant sur des transparents pour justifier le travail fait pendant l'itération.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Réunion chronophage / perte de temps sur l'itération
+* Manque d'implication du Product Owner
+* Enlève la plus-value de l'agilité
+* Manque de confiance entre les intervenants
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Des logiciels opérationnels, plus qu'une documentation exhaustive
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* La plus haute priorité est de satisfaire le client en livrant rapidement et régulièrement des fonctionnalités à forte valeur ajoutée.
+* Le projet doit impliquer des personnes motivées. Donnez leur l'environnement et le soutien dont elles ont besoin et faites leur confiance quant au respect des objectifs.
+* La simplicité et l'art de minimiser les tâches parasites, sont appliqués comme principes essentiels.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Important
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Recentrer sur la démonstration d'un produit fonctionnel
+* Le Scrum Master doit recadrer pour ne pas focaliser la démo sur les actions et leur justification
+
+***
+
+> La colonne "In progress" du tableau Kanban de l'équipe contient deux fois plus de tâches que le nombre de membres de l'équipe.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Blocages
+* Pas de User Stories terminées, toutes les stories non complétées
+* Stress
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Les individus et leurs interactions, plus que les processus et les outils
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* La plus haute priorité est de satisfaire le client en livrant rapidement et régulièrement des fonctionnalités à forte valeur ajoutée.
+* La livraison s'applique à une application fonctionnelle, toutes les deux semaines à deux mois, avec une préférence pour la période la plus courte.
+* L'unité de mesure de la progression du projet est un logiciel fonctionnel (ce qui exclut de comptabiliser les fonctions non formellement achevées).
+* Les processus agiles recommandent une attention continue à l'excellence technique et à la qualité de la conception.
+* A intervalle régulier, l'équipe réfléchit aux moyens de devenir plus efficace, puis accorde et ajuste son processus de travail en conséquence.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Moyen
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Limiter le nombre de tâches par développeur dans la colonne In Progress
+* Si c'est une personne qui bloque, il faut partager les compétences
+
+***
+
+> Les intervenants externes à l'équipe (rappel équipe = Scrum Master + Product Owner + intervenants à temps plein sur le produit réalisé) posent des questions / émettent des commentaires au Daily Scrum.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Stress de l'équipe
+* Interactions perturbées
+* Perte de confiance
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Les individus et leurs interactions, plus que les processus et les outils
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Le projet doit impliquer des personnes motivées. Donnez leur l'environnement et le soutien dont elles ont besoin et faites leur confiance quant au respect des objectifs.
+* Les processus agiles recommandent une attention continue à l'excellence technique et à la qualité de la conception.
+* Les équipes s'auto-organisent afin de faire émerger les meilleures architectures, spécifications et conceptions.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Vital
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Interdire la présence d'intervenants externes ou ne les autoriser qu'à assister sans prendre la parole
+* Former les intervenants externes au préalable
+* Les intervenants externes peuvent discuter avec le Scrum Master en dehors du Daily
+
