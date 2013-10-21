@@ -1,8 +1,10 @@
 ### Le fruit du travail des participants le 10 octobre 2013 à l'occasion d'[Agile Tour Toulouse](http://att2013.herokuapp.com/event/270)
 
+26 signaux ont pu être étudiés.
+
 Les éléments ci-dessous sont le fruit du travail des participants : les jugements et propositions sont subjectifs et ne sont ni exhaustifs ni applicables en l'état à tout contexte.
 
-**Résultats en cours de saisie**
+***
 
 > Les estimations (story points) sont faites devant le tableau Kanban à l'oral et un ou deux leaders se détachent et donnent systématiquement leur point de vue.
 
@@ -481,3 +483,160 @@ _Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agili
 
 _Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
 * Arrêter la demande de validation
+
+***
+
+> Une User Story considérée finie par le développeur est présentée en revue de Sprint (démo) et le Product Owner constate qu'elle est partiellement réalisée.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Perte de temps / délai non respecté
+* Mésentente dans l'équipe
+* Perte de confiance du client
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* La collaboration avec les clients, plus que la négociation contractuelle
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Le métier et les développeurs doivent collaborer régulièrement et de préférence quotidiennement au projet.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Moyen
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Revoir la définition de fini
+* Tests d'acceptation fait par le Product Owner, les jouer avant de fermer une User Story
+* Revoir la présentation des backlogs du Product Owner, problème de communication
+
+***
+
+> L'équipe n'est pas en mesure de démontrer une User Story en revue de Sprint car il est compliqué de mettre en place le jeu de données nécessaire.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Adéquation besoin / implémentation
+* Baisse de la vélocité
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Des logiciels opérationnels, plus qu'une documentation exhaustive
+* La collaboration avec les clients, plus que la négociation contractuelle
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* La livraison s'applique à une application fonctionnelle, toutes les deux semaines à deux mois, avec une préférence pour la période la plus courte.
+* Le métier et les développeurs doivent collaborer régulièrement et de préférence quotidiennement au projet.
+* La méthode la plus efficace de transmettre l'information est une conversation en face à face.
+* Les processus agiles recommandent une attention continue à l'excellence technique et à la qualité de la conception.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Important
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* En parler à la rétrospective
+* Impliquer plus le client en amont (préparation)
+* Redécouper la User Story
+
+***
+
+> Après la revue de sprint, l'équipe décide d'annuler la rétrospective car le prochain sprint doit être préparé ainsi que quelques actions post-démo menée.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Manque d'amélioration continue => frustration
+* Agravation des problèmes existants
+* Manque de communication / isolement / manque d'écoute
+* Essouflement (manque d'intérêt suite à non dit)
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Les individus et leurs interactions, plus que les processus et les outils
+* L'adaptation au changement, plus que le suivi d'un plan
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Le métier et les développeurs doivent collaborer régulièrement et de préférence quotidiennement au projet.
+* Le projet doit impliquer des personnes motivées. Donnez leur l'environnement et le soutien dont elles ont besoin et faites leur confiance quant au respect des objectifs.
+* La méthode la plus efficace de transmettre l'information est une conversation en face à face.
+* Les équipes s'auto-organisent afin de faire émerger les meilleures architectures, spécifications et conceptions.
+* A intervalle régulier, l'équipe réfléchit aux moyens de devenir plus efficace, puis s'accorde et ajuste son processus de travail en conséquence.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Vital
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Autre timing pour les actions post démo
+* Imposer la rétrospective comme règle d'or
+* Préparer la rétrospective
+* Motiver l'équipe pour la rétrospective (bonbons)
+* Le Scrum Master doit jouer son rôle
+
+***
+
+> Les Testeurs, Business Analyst, et Product Owner émettent beaucoup de remarques / relèvent des points négatifs lors de la démo faite au métier.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Crispation entre les différents acteurs
+* Insatisfaction client
+* Surcoût projet
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Les individus et leurs interactions, plus que les processus et les outils
+* La collaboration avec les clients, plus que la négociation contractuelle
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* La plus haute priorité est de satisfaire le client en livrant rapidement et régulièrement des fonctionnalités à forte valeur ajoutée.
+* La livraison s'applique à une application fonctionnelle, toutes les deux semaines à deux mois, avec une préférence pour la période la plus courte.
+* Le métier et les développeurs doivent collaborer régulièrement et de préférence quotidiennement au projet.
+* Les équipes s'auto-organisent afin de faire émerger les meilleures architectures, spécifications et conceptions.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Important
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Renouer le dialogue / impliquer les testeurs
+* Accélérer les livraisons / cycles plus courts
+* Davantage de remontée du client
+* Chef de projet doit réorganiser la communication
+
+***
+
+> Plusieurs jours que le build sur la plateforme d'intégration continue est au rouge et personne ne s'en préoccupe. Chaque développeur rencontre individuellement des difficultés à faire fonctionner le logiciel sur son poste.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Accumuler du retard / des dysfonctionnements
+* Problème de cohésion d'équipe
+* Incapacité d'avancer dans les développements
+* Equipe qui ne se sent pas concernée par la qualité, démotivée
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Des logiciels opérationnels, plus qu'une documentation exhaustive
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Le projet doit impliquer des personnes motivées. Donnez leur l'environnement et le soutien dont elles ont besoin et faites leur confiance quant au respect des objectifs.
+* Les processus agiles recommandent une attention continue à l'excellence technique et à la qualité de la conception.
+* Les équipes s'auto-organisent afin de faire émerger les meilleures architectures, spécifications et conceptions.
+* A intervalle régulier, l'équipe réfléchit aux moyens de devenir plus efficace, puis accorde son processus de travail en conséquence.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Vital
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* C'est à l'équipe via le Daily d'identifier le blocage et de s'organiser
+* Redéfinir les fondamentaux
+* Essayer de mettre en place du BDD ou corriger les tests
+
+
+***
+
+> La hiérarchie (ex: le DSI) demande par mail une estimation en j.H du reste à faire sur le projet en cours à l'équipe de développement.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Le chef de projet va devoir faire tampon entre le client et les développeurs
+* Risque de crispation / frustration
+* Echec / fin de l'agilité
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* La collaboration avec les clients, plus que la négociation contractuelle
+* L'adaptation au changement, plus que le suivi d'un plan
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* La plus haute priorité est de satisfaire le client en livrant rapidement et régulièrement des fonctionnalités à forte valeur ajoutée.
+* Le changement est accepté, même tardivement dans le développement, car les processus agiles exploitent le changement comme avantage compétitif pour le client.
+* Le projet doit impliquer des personnes motivées. Donnez leur l'environnement et le soutien dont elles ont besoin et faites leur confiance quant au respect des objectifs.
+* L'unité de mesure de la progression du projet est un logiciel fonctionnel (ce qui exclut de comptabiliser les fonctions non formellement achevées).
+* La simplicité et l'art de minimiser les tâches parasites, sont appliqués comme principes essentiels.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Important
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Formation / acceptation de la méthode
+* Faire évoluer le processus de reporting
