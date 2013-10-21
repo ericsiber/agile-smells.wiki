@@ -372,3 +372,112 @@ _Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
 * Former les intervenants externes au préalable
 * Les intervenants externes peuvent discuter avec le Scrum Master en dehors du Daily
 
+***
+
+> Lors du Daily Scrum, les membres de l'équipe s'adressent au Scrum Master et celui-ci intervient régulièrement entre les différentes prises de parole.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Le reste de l'équipe perd en responsabilité
+* Le reste de l'équipe n'est plus force de proposition
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Les individus et leurs interactions, plus que les processus et les outils
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Le projet doit impliquer des personnes motivées. Donnez leur l'environnement et le soutien dont elles ont besoin et faites leur confiance quant au respect des objectifs.
+* Les processus agiles recommandent une attention continue à l'excellence technique et à la qualité de la conception.
+* Les équipes s'auto-organisent afin de faire émerger les meilleures architectures, spécifications et conceptions.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Vital
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Sablier pour temps de parole
+
+***
+
+> Un développeur prend la main en début de revue de code et décide de refactorer une partie du code. Ce refactoring dure toute la durée allouée à la revue et les autres développeurs ont perdu le fil.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Démotivation
+* Baisse de la collaboration, destructuration de l'équipe
+* Connaissance non partagée
+* Risque de story non finie
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Les individus et leurs interactions, plus que les processus et les outils
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Le projet doit impliquer des personnes motivées. Donnez leur l'environnement et le soutien dont elles ont besoin et faites leur confiance quant au respect des objectifs.
+* Les équipes s'auto-organisent afin de faire émerger les meilleures architectures, spécifications et conceptions.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Moyen
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Tracer la revue de code, la partager
+* Prioriser l'action de refactoring
+* Rappeler le but de la revue de code
+
+***
+
+> Certains membres de l'équipe travaillent toujours sur la même partie, qu'elle soit technique ou fonctionnelle
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Dépendance vis à vis de ces membres => connaissance non partagée
+* Effectif réduit / savoir faire
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Les individus et leurs interactions, plus que les processus et les outils
+* L'adaptation au changement, plus que le suivi d'un plan
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Le projet doit impliquer des personnes motivées. Donnez leur l'environnement et le soutien dont elles ont besoin et faites leur confiance quant au respect des objectifs.
+* La méthode la plus efficace de transmettre l'information est une conversation en face à face.
+* A intervalle régulier, l'équipe réfléchit aux moyens de devenir plus efficace, puis accorde et ajuste son processus de travail en conséquence.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Moyen
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Partager le point en rétrospective
+* Permuter / binômer
+
+***
+
+> Le Product Owner n'est que rarement présent lors du Daily Scrum
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Pas au courant de ce qui se passe (pas vraiment de suivi)
+* Réactions tardives
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Les individus et leurs interactions, plus que les processus et les outils
+* La collaboration avec les clients, plus que la négociation contractuelle
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Le métier et les développeurs doivent collaborer régulièrement et de préférence quotidiennement au projet.
+* La méthode la plus efficace de transmettre l'information est une conversation en face à face.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Important
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Le Product Owner doit être présent à chaque Daily Scrum
+* Adapter le Daily Scrum en fonction du planning de tout le monde
+
+***
+
+> Le Manager du service valide systématiquement les choix techniques (techno, conception) faits par l'équipe de développement.
+
+_Identifiez les impacts à court/moyen terme que ce comportement pourrait avoir_ :
+* Pas d'échange
+* Pas de responsabilisation de l'équipe
+
+_Quelle(s) valeur(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Les individus et leurs interactions, plus que les processus et les outils
+
+_Quel(s) principe(s) du Manifeste Agile ce comportement remet-il en question ?_
+* Le projet doit impliquer des personnes motivées. Donnez leur l'environnement et le soutien dont elles ont besoin et faites leur confiance quant au respect des objectifs.
+* Les équipes s'auto-organisent afin de faire émerger les meilleures architectures, spécifications et conceptions.
+
+_Niveau de préoccupation du signal en tant que frein dans l'adoption de l'agilité_ : Moyen
+
+_Identifiez des leviers / actions sur le court terme pour traiter ce signal :_
+* Arrêter la demande de validation
