@@ -5,5 +5,5 @@ Vous y trouverez :
 * [Les différentes occurences de l'atelier et résultat du travail réalisé par les participants](wiki/Résumé-ateliers)
 
 Les ressources de l'atelier :
-* [Support de travail regroupant la totalité des signaux](./tree/master/ressources/SupportSignaux.pdf) ([version .docx](./tree/master/ressources/SupportSignaux.docx))
-* [Template de fiche signal](./tree/master/ressources/TemplateSignal.pdf) ([version .docx](./tree/master/ressources/TemplateSignal.docx))
+* [Support de travail regroupant la totalité des signaux](./blob/master/ressources/SupportSignaux.pdf) ([version .docx](./blob/master/ressources/SupportSignaux.docx))
+* [Template de fiche signal](./blob/master/ressources/TemplateSignal.pdf) ([version .docx](./blob/master/ressources/TemplateSignal.docx))
