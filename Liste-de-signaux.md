@@ -1,5 +1,5 @@
 Cette page recense un ensemble de signaux, regroupés par catégories.
-Vous trouverez également le [support de travail regroupant la totalité des signaux](../tree/master/ressources/SupportSignaux.pdf) ([version .docx](../tree/master/ressources/SupportSignaux.docx))
+Vous trouverez également le [support de travail regroupant la totalité des signaux](../tree/ressources/SupportSignaux.pdf) ([version .docx](../tree/ressources/SupportSignaux.docx))
 
 ## Sprint Planning
 * Le Scrum Master affecte les User Stories aux membres de l’équipe lors du Sprint Planning.
